@@ -1,0 +1,15 @@
+# Entorno virtual (cada quien instala el suyo con requirements.txt)
+venv/
+.venv/
+
+# Variables de entorno y credenciales - NUNCA subir esto
+.env
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Archivos generados por PyInstaller al compilar el .exe
+build/
+dist/
+*.spec
